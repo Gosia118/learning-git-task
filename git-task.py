@@ -14,3 +14,6 @@ for shop, products_list in shopping_list.items():
    products_list = [product.capitalize() for product in products_list]
    print(f"Ide do {shop}, kupuję tu następujące rzeczy:{products_list}")
    quantity += len(products_list)
+
+
+print(f"W sumie kupuję {quantity} produktów.")
