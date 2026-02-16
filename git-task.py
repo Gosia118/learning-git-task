@@ -4,7 +4,8 @@ print("Lista zakupów")
 
 shopping_list = {
     'piekarnia' : ['chleb', 'pączek', 'bułki'],
-    'warzywniak' : ['marchew', 'seler', 'rukola']
+    'warzywniak' : ['marchew', 'seler', 'rukola'],
+    'drogeria' : ['szampon', 'pasta do zębów']
 }
 
 quantity = 0
