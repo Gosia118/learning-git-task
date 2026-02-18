@@ -18,3 +18,4 @@ for shop, products_list in shopping_list.items():
 
 
 print(f"W sumie kupuję {quantity} produktów.")
+print("Pozdrawiam")
